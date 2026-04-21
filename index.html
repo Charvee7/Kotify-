@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pink App</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Mobile Frame -->
+  <div class="phone-frame">
+    <div class="screen" id="app">
+
+      <!-- HOME SCREEN -->
+      <div class="screen-view active" id="home-screen">
+        <div class="bg-blobs">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="blob blob-3"></div>
+        </div>
+
+        <header class="home-header">
+          <div class="logo-pill">✦ BLOOM</div>
+          <div class="header-icons">
+            <span class="icon-btn">🔔</span>
+            <span class="icon-btn">⚙️</span>
+          </div>
+        </header>
+
+        <div class="hero-section">
+          <p class="hero-tag">Welcome back 🌸</p>
+          <h1 class="hero-title">Discover<br /><em>Beautiful</em><br />Things</h1>
+          <p class="hero-sub">A curated space of creativity, warmth, and inspiration.</p>
+          <button class="cta-btn" onclick="navigate('creators-screen')">
+            Meet the Creators
+            <span class="btn-arrow">→</span>
+          </button>
+        </div>
+
+        <div class="card-row">
+          <div class="mini-card">
+            <div class="card-icon">🎨</div>
+            <p>Art</p>
+          </div>
+          <div class="mini-card active-card">
+            <div class="card-icon">✍️</div>
+            <p>Write</p>
+          </div>
+          <div class="mini-card">
+            <div class="card-icon">🎵</div>
+            <p>Music</p>
+          </div>
+          <div class="mini-card">
+            <div class="card-icon">📸</div>
+            <p>Photo</p>
+          </div>
+        </div>
+
+        <div class="featured-section">
+          <div class="section-header">
+            <span class="section-label">Featured</span>
+            <span class="see-all">See all →</span>
+          </div>
+          <div class="featured-card">
+            <div class="featured-img"></div>
+            <div class="featured-text">
+              <span class="tag-badge">Trending 🔥</span>
+              <h3>Creative Minds of 2025</h3>
+              <p>Explore the work of our brilliant team of creators shaping the future.</p>
+            </div>
+          </div>
+        </div>
+
+        <nav class="bottom-nav">
+          <div class="nav-item active" onclick="navigate('home-screen')">
+            <span>🏠</span><label>Home</label>
+          </div>
+          <div class="nav-item" onclick="navigate('creators-screen')">
+            <span>✨</span><label>Creators</label>
+          </div>
+          <div class="nav-item">
+            <span>🔍</span><label>Explore</label>
+          </div>
+          <div class="nav-item">
+            <span>👤</span><label>Profile</label>
+          </div>
+        </nav>
+      </div>
+
+      <!-- CREATORS SCREEN -->
+      <div class="screen-view" id="creators-screen">
+        <div class="bg-blobs creators-blobs">
+          <div class="blob blob-c1"></div>
+          <div class="blob blob-c2"></div>
+        </div>
+
+        <header class="creators-header">
+          <button class="back-btn" onclick="navigate('home-screen')">← Back</button>
+          <h2 class="creators-title">Our Creators</h2>
+          <div class="spacer"></div>
+        </header>
+
+        <div class="creators-hero">
+          <p class="creators-subtitle">The brilliant minds behind the magic ✦</p>
+        </div>
+
+        <div class="creators-list">
+
+          <div class="creator-card" style="--delay: 0.05s">
+            <div class="creator-avatar av1">CC</div>
+            <div class="creator-info">
+              <h3>Charvee Chhatwani</h3>
+              <p class="creator-role">Creative Director</p>
+              <div class="creator-tags">
+                <span class="ctag">Design</span>
+                <span class="ctag">Strategy</span>
+              </div>
+            </div>
+            <div class="creator-badge">✦</div>
+          </div>
+
+          <div class="creator-card" style="--delay: 0.1s">
+            <div class="creator-avatar av2">DR</div>
+            <div class="creator-info">
+              <h3>D Rasi Shree</h3>
+              <p class="creator-role">Visual Artist</p>
+              <div class="creator-tags">
+                <span class="ctag">Art</span>
+                <span class="ctag">Illustration</span>
+              </div>
+            </div>
+            <div class="creator-badge">✦</div>
+          </div>
+
+          <div class="creator-card" style="--delay: 0.15s">
+            <div class="creator-avatar av3">DG</div>
+            <div class="creator-info">
+              <h3>Dishita Gupta</h3>
+              <p class="creator-role">Content Curator</p>
+              <div class="creator-tags">
+                <span class="ctag">Writing</span>
+                <span class="ctag">Media</span>
+              </div>
+            </div>
+            <div class="creator-badge">✦</div>
+          </div>
+
+          <div class="creator-card" style="--delay: 0.2s">
+            <div class="creator-avatar av4">DY</div>
+            <div class="creator-info">
+              <h3>Drishti Yadav</h3>
+              <p class="creator-role">UX Researcher</p>
+              <div class="creator-tags">
+                <span class="ctag">Research</span>
+                <span class="ctag">UX</span>
+              </div>
+            </div>
+            <div class="creator-badge">✦</div>
+          </div>
+
+        </div>
+
+        <div class="collab-banner">
+          <span>💌</span>
+          <p>Want to join our creator circle?</p>
+          <button class="join-btn">Apply Now</button>
+        </div>
+
+        <nav class="bottom-nav">
+          <div class="nav-item" onclick="navigate('home-screen')">
+            <span>🏠</span><label>Home</label>
+          </div>
+          <div class="nav-item active" onclick="navigate('creators-screen')">
+            <span>✨</span><label>Creators</label>
+          </div>
+          <div class="nav-item">
+            <span>🔍</span><label>Explore</label>
+          </div>
+          <div class="nav-item">
+            <span>👤</span><label>Profile</label>
+          </div>
+        </nav>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
